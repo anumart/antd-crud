@@ -1,0 +1,105 @@
+html {
+  /* App Theme */
+  --primary-blue: rgba(0, 164, 228, 1);
+  --primary-yellow: rgba(251, 175, 45, 1);
+  --deep-yellow: rgba(238, 147, 0, 1);
+  --navy: rgba(4, 61, 93, 1);
+  --bitter-sweet: rgba(255, 95, 95, 1);
+  --crimson: rgba(214, 40, 57, 1);
+  --kelly-green: rgba(18, 195, 2, 1);
+  --shamrock-green: rgba(16, 150, 71, 1);
+  --verdigris: rgba(39, 186, 194, 1);
+  --light-sky: rgba(115,211,255,1);
+
+  /* Table UI */
+  --tb-bggreen: rgba(228, 252, 222, 0.4);
+  --tb-bordergreen: rgba(188, 255, 170, 1);
+
+  /* Payment Method Tag */
+  /* NetTransfer */
+  --mint: rgba(9, 188, 138, 1);
+  /* Transfer */
+  --teal: rgba(2, 125, 131, 1);
+  /* Cheque */
+  --medium-slate-blue: rgba(118, 106, 206, 1);
+  /* SWIFT */
+  --sky-margenta: rgba(196, 91, 170, 1);
+  /* SWIFT B */
+  --purple: rgba(115, 0, 113, 1);
+  /* BahtNet */
+  --polynesian-blue: rgba(4, 67, 137, 1);
+  /* DepositMargin */
+  --tomato: rgba(248, 90, 62, 1);
+  /* NoPayment */
+  --dim-grey: rgba(116, 109, 117, 1);
+  /* Transfer FCD */
+  --beaver: rgba(184, 150, 133, 1);
+}
+
+/* Color Classname */
+.primary-blue {
+  color: rgba(0, 164, 228, 1);
+}
+.primary-yellow {
+  color: rgba(251, 175, 45, 1);
+}
+.info {
+  color: rgba(0, 164, 228, 1);
+}
+.deep-yellow {
+  color: rgba(238, 147, 0, 1);
+}
+.light-sky{
+  color: rgba(115,211,255,1);
+}
+.navy {
+  color: rgba(4, 61, 93, 1);
+}
+.bitter-sweet {
+  color: rgba(255, 95, 95, 1);
+}
+.crimsom {
+  color: rgba(214, 40, 57, 1);
+}
+.kelly-green {
+  color: rgba(18, 195, 2, 1);
+}
+.shamrock-green {
+  color: rgba(16, 150, 71, 1);
+}
+.mint {
+  color: rgba(9, 188, 138, 1);
+}
+.verdigris {
+  color: rgba(39, 186, 194, 1);
+}
+.teal {
+  color: rgba(2, 125, 131, 1);
+}
+.medium-slate-blue {
+  color: rgba(118, 106, 206, 1);
+}
+.sky-margenta {
+  color: rgba(196, 91, 170, 1);
+}
+.polynesian-blue {
+  color: rgba(4, 67, 137, 1);
+}
+.tomato {
+  color: rgba(248, 90, 62, 1);
+}
+.dim-grey {
+  color: rgba(116, 109, 117, 1);
+}
+.purple {
+  color: rgba(115, 0, 113, 1);
+}
+.beaver {
+  color: rgba(184, 150, 133, 1);
+}
+.column-highlight {
+  background-color: rgba(120, 195, 250, 0.06) !important;
+}
+th.column-highlight, .ant-table-tbody tr.ant-table-row:hover > .column-highlight, .ant-table-tbody tr > td.ant-table--cell-row-hover.column-highlight {
+  background-color: rgba(84, 160, 216, 0.12) !important;
+}

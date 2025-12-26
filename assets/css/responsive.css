@@ -1,0 +1,45 @@
+/*///////// @media queries //////////*/
+
+/* ----------- Extra Small devices (mobile, 1px and up) ----------- */
+@media screen and (min-device-width: 1px) and (min-width: 1px) and (-webkit-min-device-pixel-ratio: 1) {
+  .appname,
+  .appname > span {
+    display: none;
+  }
+}
+
+/* ----------- Small devices (tablets, 768px and up) ----------- */
+@media screen and (min-device-width: 768px) and (min-width: 768px) and (-webkit-min-device-pixel-ratio: 1) {
+  .appname,
+  .appname > span {
+    display: none;
+  }
+}
+
+/* ----------- Medium devices (desktops, 992px and up) ----------- */
+@media screen and (min-device-width: 992px) and (min-width: 992px) and (-webkit-min-device-pixel-ratio: 1) {
+  .appname,
+  .appname > span {
+    margin-left: 8px;
+    font-size: 18px;
+    display: flex;
+  }
+}
+
+/* ----------- Large devices (large desktops, 1200px and up) ----------- */
+@media screen and (min-device-width: 1200px) and (min-width: 1200px) and (-webkit-min-device-pixel-ratio: 2) and (min-resolution: 192dpi) {
+  .appname,
+  .appname > span {
+    margin-left: 8px;
+    font-size: 18px;
+    display: flex;
+  }
+}
+
+
+/* ----------- Special case XLarge devices (Xlarge desktops, 1600px to 1700px) ----------- */
+@media screen and (min-device-width: 1600px) and (min-width: 1600px) and (max-width: 1700px) and (max-device-width: 1700px) and (-webkit-min-device-pixel-ratio: 2) and (min-resolution: 192dpi) {
+ .deal-avatar-gap {
+ padding-left: 16px;
+ }
+}

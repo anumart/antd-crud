@@ -1,0 +1,640 @@
+/* text decor */
+.strikethrough {
+    text-decoration: line-through;
+  }
+  
+  /* App Popover */
+  .black-popover.ant-popover > .ant-popover-content > .ant-popover-inner > .ant-popover-title {
+    color: white;
+  }
+  
+  .black-popover.ant-popover > .ant-popover-content > .ant-popover-inner {
+    background-color: rgba(0, 0, 0, 0.75);
+  }
+  
+  .black-popover.ant-popover
+    > .ant-popover-content
+    > .ant-popover-arrow
+    > .ant-popover-arrow-content {
+    --antd-arrow-background-color: rgba(0, 0, 0, 0.75);
+  }
+  
+  /* Calculate Settment Form */
+  .cal-settle.ant-form.ant-form-vertical.ant-form-small
+    > .ant-form-item
+    > .ant-form-item-row
+    > .ant-form-item-label {
+    padding: 0 0 0px;
+  }
+  
+  
+  /* bank direction radiogroup */
+  
+  /* Sell */
+  .yellow-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--primary-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--deep-yellow);
+    background-color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+  }
+  .yellow-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--deep-yellow);
+    border-color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--deep-yellow);
+    border-color: var(--deep-yellow);
+  }
+  .yellow-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--deep-yellow);
+    border-color: var(--deep-yellow);
+  }
+  
+  /* Buy */
+  .verdigris-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--verdigris);
+    border-color: var(--verdigris);
+    filter: saturate(150%);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--verdigris);
+    filter: saturate(150%);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--verdigris);
+    background-color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--verdigris);
+    border-color: var(--verdigris);
+    filter: saturate(150%);
+  }
+  .verdigris-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--verdigris);
+    border-color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--verdigris);
+    border-color: var(--verdigris);
+  }
+  .verdigris-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--verdigris);
+    border-color: var(--verdigris);
+  }
+  
+  /* payment method radiogroup */
+  
+  /* mint-solid-radio, Net Transfer */
+  .mint-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--mint);
+    border-color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--mint);
+    background-color: var(--mint);
+    filter: saturate(150%);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--mint);
+    filter: saturate(150%);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--mint);
+    border-color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--mint);
+    border-color: var(--mint);
+  }
+  .mint-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--mint);
+    border-color: var(--mint);
+    filter: saturate(150%);
+  }
+  .mint-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--mint);
+    border-color: var(--mint);
+  }
+  
+  /* teal-solid-radio, Transfer */
+  .teal-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--teal);
+    background-color: var(--teal);
+    filter: saturate(150%);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--teal);
+    filter: saturate(150%);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+  .teal-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--teal);
+    border-color: var(--teal);
+    filter: saturate(150%);
+  }
+  .teal-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+  
+  /* mediumslateblue-solid-radio, Cheque */
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--medium-slate-blue);
+    border-color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--medium-slate-blue);
+    background-color: var(--medium-slate-blue);
+    filter: saturate(150%);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--medium-slate-blue);
+    filter: saturate(150%);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--medium-slate-blue);
+    border-color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--medium-slate-blue);
+    border-color: var(--medium-slate-blue);
+  }
+  .mediumslateblue-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--medium-slate-blue);
+    border-color: var(--medium-slate-blue);
+    filter: saturate(150%);
+  }
+  .mediumslateblue-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--medium-slate-blue);
+    border-color: var(--medium-slate-blue);
+  }
+  
+  /* skymargenta-solid-radio, SWIFT */
+  .skymargenta-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--sky-margenta);
+    border-color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--sky-margenta);
+    background-color: var(--sky-margenta);
+    filter: saturate(150%);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--sky-margenta);
+    filter: saturate(150%);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--sky-margenta);
+    border-color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--sky-margenta);
+    border-color: var(--sky-margenta);
+  }
+  .skymargenta-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--sky-margenta);
+    border-color: var(--sky-margenta);
+    filter: saturate(150%);
+  }
+  .skymargenta-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--sky-margenta);
+    border-color: var(--sky-margenta);
+  }
+  
+  /* polynesianblue-solid-radio, BahtNet */
+  .polynesianblue-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--polynesian-blue);
+    border-color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--polynesian-blue);
+    background-color: var(--polynesian-blue);
+    filter: saturate(150%);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--polynesian-blue);
+    filter: saturate(150%);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--polynesian-blue);
+    border-color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--polynesian-blue);
+    border-color: var(--polynesian-blue);
+  }
+  .polynesianblue-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--polynesian-blue);
+    border-color: var(--polynesian-blue);
+    filter: saturate(150%);
+  }
+  .polynesianblue-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--polynesian-blue);
+    border-color: var(--polynesian-blue);
+  }
+  
+  /* tomato-solid-radio, Deposit Margin */
+  .tomato-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--tomato);
+    border-color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--tomato);
+    background-color: var(--tomato);
+    filter: saturate(150%);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--tomato);
+    filter: saturate(150%);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--tomato);
+    border-color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--tomato);
+    border-color: var(--tomato);
+  }
+  .tomato-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--tomato);
+    border-color: var(--tomato);
+    filter: saturate(150%);
+  }
+  .tomato-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--tomato);
+    border-color: var(--tomato);
+  }
+  
+  /* purple-solid-radio, Swift B */
+  .purple-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--purple);
+    border-color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--purple);
+    background-color: var(--purple);
+    filter: saturate(150%);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--purple);
+    filter: saturate(150%);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--purple);
+    border-color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--purple);
+    border-color: var(--purple);
+  }
+  .purple-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--purple);
+    border-color: var(--purple);
+    filter: saturate(150%);
+  }
+  .purple-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--purple);
+    border-color: var(--purple);
+  }
+  
+  /* dimgrey-solid-radio, No Payment */
+  .dimgrey-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--dim-grey);
+    border-color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--dim-grey);
+    background-color: var(--dim-grey);
+    filter: saturate(150%);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--dim-grey);
+    filter: saturate(150%);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--dim-grey);
+    border-color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--dim-grey);
+    border-color: var(--dim-grey);
+  }
+  .dimgrey-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--dim-grey);
+    border-color: var(--dim-grey);
+    filter: saturate(150%);
+  }
+  .dimgrey-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--dim-grey);
+    border-color: var(--dim-grey);
+  }
+
+/* beaver-solid-radio, Transfer FCD */
+  .beaver-solid-radio.ant-radio-button-wrapper:hover {
+    position: relative;
+    color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    z-index: 1;
+    color: #fff;
+    background: var(--beaver);
+    border-color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled)::before {
+    background-color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):first-child {
+    border-color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    border-color: var(--beaver);
+    background-color: var(--beaver);
+    filter: saturate(150%);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover::before {
+    background-color: var(--beaver);
+    filter: saturate(150%);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--beaver);
+    border-color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active::before {
+    background-color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    color: #fff;
+    background: var(--beaver);
+    border-color: var(--beaver);
+  }
+  .beaver-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):hover {
+    color: #fff;
+    background: var(--beaver);
+    border-color: var(--beaver);
+    filter: saturate(150%);
+  }
+  .beaver-solid-radio.ant-radio-group-solid
+    .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled):active {
+    color: #fff;
+    background: var(--beaver);
+    border-color: var(--beaver);
+  }
+  /* Opacity */
+  .opacity20 {
+    opacity: 0.2;
+  }
+  

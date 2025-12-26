@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.127" height="16" viewBox="0 0 15.127 16">
+  <g id="ic_pending-task" transform="translate(0.5 0.5)">
+    <rect id="Rectangle_242" data-name="Rectangle 242" width="6" height="1" transform="translate(2.83 2.9)" fill="#fff"/>
+    <rect id="Rectangle_243" data-name="Rectangle 243" width="4" height="1" transform="translate(2.828 5.22)" fill="#fff"/>
+    <path id="Path_347" data-name="Path 347" d="M-13976.527,10526.229V10520h-11.633v15h6.725" transform="translate(13988.16 -10520)" fill="none" stroke="#fff" stroke-width="1"/>
+    <g id="Ellipse_59" data-name="Ellipse 59" transform="translate(9.627 7.5)" fill="none" stroke="#fff" stroke-width="1">
+      <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+      <circle cx="1.5" cy="1.5" r="1" fill="none"/>
+    </g>
+    <g id="Rectangle_244" data-name="Rectangle 244" transform="translate(7.627 12.5)" fill="none" stroke="#fff" stroke-width="1">
+      <rect width="7" height="3" stroke="none"/>
+      <rect x="0.5" y="0.5" width="6" height="2" fill="none"/>
+    </g>
+    <rect id="Rectangle_245" data-name="Rectangle 245" width="1" height="4" transform="translate(10.627 9.5)" fill="#fff"/>
+  </g>
+</svg>

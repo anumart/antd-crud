@@ -1,0 +1,7 @@
+export const formatDateTime = {
+  DDMMYYYY_SLASH: 'DD/MM/YYYY',
+  DDMMMYYYY_SPACE: 'DD MMM YYYY',
+  FULLDATETIME: 'YYYY-MM-DD HH:mm:ss',
+  YYYYMMDD: 'YYYY-MM-DD',
+  YYYYMMMDD_SPACE: 'YYYY MMM DD'
+};

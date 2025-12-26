@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "lib": ["es6", "es2015", "dom", "dom.iterable", "esnext"],
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "strictNullChecks": true,
+    "jsx": "react",
+    "sourceMap": true,
+    "removeComments": true,
+    "baseUrl": ".",
+    "paths": {
+      "@Screens/*": ["./src/screens/*"],
+      "@Components/*": ["./src/components/*"],
+      "@Configs/*": ["./src/configs/*"],
+      "@Routes/*": ["./src/routes/*"],
+      "@Constants/*": ["./src/constants/*"],
+      "@Actions/*": ["./src/redux/actions/*"],
+      "@Reducers/*": ["./src/redux/reducers/*"],
+      "@Services/*": ["./src/services/*"],
+      "@Utils/*": ["./src/utils/*"],
+      "@Assets/*": ["./assets/*"],
+      "@Locales/*": ["./translates/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
